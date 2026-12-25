@@ -18,7 +18,7 @@ Install JDK 21 and Gradle 9.2.1, then run `gradle build` in this folder. The jar
 3. Remove Sodium (and mods that need it): it replaces the chunk renderer this mod hooks into.
 
 ## Controls
-- Right Shift: mod menu (double-click a mod for its options)
+- P: mod menu (double-click a mod for its options)
 - X: X-ray on/off
 Both can be rebound under Options > Controls.
 
